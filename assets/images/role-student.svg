@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Student">
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 22l24-10 24 10-24 10-24-10z"/>
+    <path d="M18 29v10c0 6 28 6 28 0V29"/>
+    <path d="M56 22v14"/>
+    <circle cx="56" cy="39" r="3"/>
+    <path d="M24 44c2.5 4 13.5 4 16 0"/>
+  </g>
+</svg>
+

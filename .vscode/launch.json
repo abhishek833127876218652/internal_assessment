@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "type": "firefox",
+            "request": "launch",
+            "name": "Launch Firefox against localhost",
+            "url": "http://localhost/internal/index.php",
+            "webRoot": "/opt/lampp/htdocs/internal",          // root of htdocs, not the “internal” sub‑folder
+            "runtimeExecutable": "/usr/bin/firefox",     // adjust if Firefox is elsewhere
+            "reloadOnChange": true,
+            "reAttach": true
+        }
+    ]
+}
